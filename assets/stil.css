@@ -19,6 +19,15 @@ mark{background:var(--amber);color:var(--grund);padding:0 4px}
 nav{margin-top:48px;border-top:2px solid var(--gruen);padding-top:16px}
 
 /* Startseite */
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.leiste{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;flex-wrap:wrap}
+.sprung{display:flex;gap:28px;margin:0;padding:0;border:0}
+.sprung a{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:22px;line-height:1;color:var(--text);text-decoration:none;padding:8px 0 6px;border-bottom:3px solid transparent;transition:border-color .2s ease-out,color .2s ease-out}
+.sprung .n-band:hover,.sprung .n-band:focus-visible{border-color:var(--rot);color:var(--rot)}
+.sprung .n-saal:hover,.sprung .n-saal:focus-visible{border-color:var(--gruen);color:var(--gruen)}
+.sprung .n-fans:hover,.sprung .n-fans:focus-visible{border-color:var(--amber);color:var(--amber)}
+.rolle{scroll-margin-top:32px}
 .start main{max-width:1040px}
 .start .kopf{max-width:640px}
 .start h1{font-size:clamp(44px,7vw,76px);line-height:.98;margin:56px 0 20px}
@@ -44,4 +53,6 @@ nav{margin-top:48px;border-top:2px solid var(--gruen);padding-top:16px}
   .handy{width:min(260px,72vw);margin:0 auto 12px}
   .handy img{border-width:8px;border-radius:38px}
   .rolle dl{grid-template-columns:1fr;gap:18px}
+  .sprung{gap:22px}
+  .sprung a{font-size:20px}
 }

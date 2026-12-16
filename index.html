@@ -1,15 +1,16 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Jeckpoint</title><meta name="description" content="Die App zur Kölner Karnevalssession für Bands, Veranstalter und Fans."><link rel="preload" href="/assets/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/stil.css?v=2"></head><body class="start"><main>
-<a class="logo" href="/"><img src="/assets/logo.png" alt="" width="34" height="44"><img src="/assets/schriftzug.svg" alt="Jeckpoint"></a>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Jeckpoint</title><meta name="description" content="Die App zur Kölner Karnevalssession für Bands, Veranstalter und Fans."><link rel="preload" href="/assets/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/stil.css?v=3"></head><body class="start"><main>
+<header class="leiste"><a class="logo" href="/"><img src="/assets/logo.png" alt="" width="34" height="44"><img src="/assets/schriftzug.svg" alt="Jeckpoint"></a>
+<nav class="sprung" aria-label="Für wen"><a href="#bands" class="n-band">Bands</a><a href="#veranstalter" class="n-saal">Veranstalter</a><a href="#fans" class="n-fans">Fans</a></nav></header>
 <div class="kopf">
 <h1>Die App zur Kölner Karnevalssession</h1>
 <p>Für Bands, Veranstalter und Fans. Sehen, wer wo spielt, wann die Band am Saal ist und was es Neues gibt.</p>
 </div>
 
-<section class="rolle rolle-band" aria-labelledby="band">
+<section class="rolle rolle-band" id="bands" aria-labelledby="band-titel">
 <figure class="handy"><img src="/assets/bilder/band.webp" srcset="/assets/bilder/band-360.webp 360w, /assets/bilder/band.webp 720w" sizes="(max-width:760px) 260px, 300px" width="720" height="1565" alt="Startseite einer Band: nächster Auftritt im Gürzenich mit Ankunftszeit, darunter der Knopf „Wir sind da“"></figure>
 <div>
-<h2 id="band">Für die Band</h2>
+<h2 id="band-titel">Für die Band</h2>
 <p class="frage">Wo müssen wir hin, und wann sind wir dran?</p>
 <dl>
 <div><dt>Euer Abend</dt><dd>Säle, Uhrzeiten, Route und Countdown.</dd></div>
@@ -20,10 +21,10 @@
 </div>
 </section>
 
-<section class="rolle rolle-saal" aria-labelledby="saal">
+<section class="rolle rolle-saal" id="veranstalter" aria-labelledby="saal-titel">
 <figure class="handy"><img src="/assets/bilder/veranstalter.webp" srcset="/assets/bilder/veranstalter-360.webp 360w, /assets/bilder/veranstalter.webp 720w" sizes="(max-width:760px) 260px, 300px" width="720" height="1565" alt="Startseite eines Veranstalters: die nächste Band ist in 9 Minuten an der Saaltür, darunter eine Karte von Köln mit den Bands"></figure>
 <div>
-<h2 id="saal">Für Veranstalter</h2>
+<h2 id="saal-titel">Für Veranstalter</h2>
 <p class="frage">Wo steckt die nächste Band, und wann ist sie da?</p>
 <dl>
 <div><dt>Live-Karte</dt><dd>Ihr seht, wo die Bands sind, sobald sie teilen.</dd></div>
@@ -34,10 +35,10 @@
 </div>
 </section>
 
-<section class="rolle rolle-fans" aria-labelledby="fans">
+<section class="rolle rolle-fans" id="fans" aria-labelledby="fans-titel">
 <figure class="handy"><img src="/assets/bilder/fans.webp" srcset="/assets/bilder/fans-360.webp 360w, /assets/bilder/fans.webp 720w" sizes="(max-width:760px) 260px, 300px" width="720" height="1565" alt="Startseite für Fans: Tage bis Weiberfastnacht, die ausgewählten Bands, wer gerade angekommen ist und News der Bands"></figure>
 <div>
-<h2 id="fans">Für Fans</h2>
+<h2 id="fans-titel">Für Fans</h2>
 <p class="frage">Alles von den Bands, die dich interessieren.</p>
 <dl>
 <div><dt>Deine Bands</dt><dd>Such dir aus, wen du sehen willst.</dd></div>
